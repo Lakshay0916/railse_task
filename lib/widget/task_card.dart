@@ -15,7 +15,7 @@ class TaskCard extends StatelessWidget {
     final provider = Provider.of<TaskProvider>(context);
     final now = DateTime.now();
 
-    // Deadline logic
+
     String deadlineLabel = '';
     Color deadlineColor = Colors.grey;
 
@@ -45,7 +45,7 @@ class TaskCard extends StatelessWidget {
             Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Left side: Task details
+                
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -83,7 +83,7 @@ class TaskCard extends StatelessWidget {
                   ),
                 ),
 
-                // Right side: Overdue / Completed / Due date + Start date
+              
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
@@ -134,7 +134,7 @@ class TaskCard extends StatelessWidget {
 
             const SizedBox(height: 8),
 
-            // Bottom: Action button
+
             Align(
               alignment: Alignment.centerRight,
               child: Builder(
